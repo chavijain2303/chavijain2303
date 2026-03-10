@@ -31,10 +31,11 @@ Python • SQL • Power BI • Data Analysis • Data Visualization • Explora
 ---
 
 ### 📫 How to Reach Me
-
 📧 **Email:** chavijain2303@gmail.com  
-💼 **LinkedIn:** www.linkedin.com/in/chavijain2303
-🌐 **Portfolio:** https://portfoliochavijain2303.vercel.app
+💼 **LinkedIn:** www.linkedin.com/in/chavijain2303  
+🌐 **Portfolio:** [Your Portfolio Link](https://portfoliochavijain2303.vercel.app
+)
+
 
 ---
 
@@ -72,30 +73,6 @@ Python • SQL • Power BI • Data Analysis • Data Visualization • Explora
 - DAX  
 - Excel  
 
----
-
-# 📊 Featured Projects
-
-### 📈 Vendor Performance Analysis
-- Analyzed **10K+ retail records** integrating multiple datasets using Python and SQL  
-- Engineered **15+ KPIs** including profit margin and stock turnover  
-- Discovered **$2.7M unsold inventory insights**  
-- Built interactive **Power BI dashboard**
-
----
-
-### 📑 ReportIQ – Automated Business Report Extraction
-- Built **Python PDF extraction pipeline using pdfplumber**
-- Developed **Flask APIs for automated report ingestion**
-- Converted unstructured PDFs into structured datasets
-- Integrated PostgreSQL datasets with Power BI dashboards
-
----
-
-### 📱 Mobile Sales Insights Dashboard
-- Analyzed **15K+ mobile sales transactions**
-- Developed **10+ KPIs using DAX**
-- Built an interactive dashboard for regional sales insights
 
 ---
 
