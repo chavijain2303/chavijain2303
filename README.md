@@ -33,15 +33,15 @@ Python • SQL • Power BI • Data Analysis • Data Visualization • Explora
 ### 📫 How to Reach Me
 
 📧 **Email:** chavijain2303@gmail.com  
-💼 **LinkedIn:** www.linkedin.com/in/YOUR-LINKEDIN  
-🌐 **Portfolio:** Your Portfolio Link
+💼 **LinkedIn:** www.linkedin.com/in/chavijain2303
+🌐 **Portfolio:** https://portfoliochavijain2303.vercel.app
 
 ---
 
 # 🔗 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
+<a href="https://www.linkedin.com/in/chavijain2303">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 <a href="https://github.com/chavijain2303">
