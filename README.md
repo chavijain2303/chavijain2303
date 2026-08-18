@@ -42,7 +42,7 @@ Python • SQL • Power BI • Data Analysis • Data Visualization • Explora
 # 🔗 Connect With Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/chavijain2303">
+<a href="https://www.linkedin.com/in/chavijain332">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 <a href="https://github.com/chavijain2303">
