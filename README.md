@@ -31,8 +31,8 @@ Python • SQL • Power BI • Data Analysis • Data Visualization • Explora
 ---
 
 ### 📫 How to Reach Me
-📧 **Email:** chavijain2303@gmail.com  
-💼 **LinkedIn:** www.linkedin.com/in/chavijain2303  
+📧 **Email:** chavijain332@gmail.com  
+💼 **LinkedIn:** www.linkedin.com/in/chavijain332  
 🌐 **Portfolio:** [Your Portfolio Link](https://portfoliochavijain2303.vercel.app
 )
 
